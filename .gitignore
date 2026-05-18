@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Xcode / SwiftPM
+DerivedData/
+.build/
+.swiftpm/
+Packages/**/.swiftpm/
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.mobileprovision
+
+# Logs
+*.log

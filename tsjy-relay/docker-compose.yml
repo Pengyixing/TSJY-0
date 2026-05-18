@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  tsjy-relay:
+    build: .
+    container_name: tsjy-relay
+    ports:
+      - "8800:8800"
+      - "8801:8801"
+    restart: always
+    environment:
+      - TZ=Asia/Shanghai
